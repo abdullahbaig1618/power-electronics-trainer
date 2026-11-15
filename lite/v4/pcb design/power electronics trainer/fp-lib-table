@@ -3,4 +3,5 @@
 	(lib (name "library") (type "KiCad") (uri "D:/Abdullah/projects/power electronics trainer/lite/v3/library.pretty") (options "") (descr ""))
 	(lib (name "banana sockets") (type "KiCad") (uri "${KIPRJMOD}/libraries/Banana Sockets/banana sockets.pretty") (options "") (descr ""))
 	(lib (name "796638-6") (type "KiCad") (uri "${KIPRJMOD}/libraries/796638-6") (options "") (descr ""))
+	(lib (name "itu_logo") (type "KiCad") (uri "${KIPRJMOD}/libraries/itu_logo.pretty") (options "") (descr ""))
 )

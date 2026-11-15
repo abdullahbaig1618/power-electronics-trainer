@@ -10,294 +10,6 @@
 		(rev "4")
 	)
 	(lib_symbols
-		(symbol "796638-6:796638-6"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -4.572 10.668 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "796638-6"
-				(at -5.08 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "796638-6:TE_796638-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/796638-6_TE_Connectivity.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description" "6 Position Terminal Block Header, Male Pins, Shrouded (4 Side) 0.200\" (5.08mm) 90°, Right Angle Through Hole"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Comment" "796638-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/796638-6_TE_Connectivity.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "EU_RoHS_Compliance" "Compliant"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "TE Connectivity"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MPN" "796638-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "PARTREV" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/796638-6/TE+Connectivity+AMP+Connectors/view-part/"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "796638-6_0_0"
-				(rectangle
-					(start -5.08 -7.62)
-					(end 5.08 10.16)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "796638-6_1_0"
-				(pin passive line
-					(at -7.62 7.62 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 5.08 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -5.08 0)
-					(length 2.54)
-					(name "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Banana sockets:Banana_Socket_2_mm"
 			(pin_numbers
 				(hide yes)
@@ -722,1232 +434,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x06_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x06_Pin"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x06, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x06_Pin_1_1"
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -7.62) (xy 0.8636 -7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Diode:SS1150"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SS1150"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.wontop.com/uploadfiles/56/sort_excel/pdf/ss1150.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "150V 1A Schottky Diode, SMA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMA*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SS1150_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SS1150_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Driver_FET:LM5109BMA"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LM5109BMA"
-				(at 0 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm5109b.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Half-Bridge Gate Driver, Output Current 1.0A, 100V, SOIC-8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Half-Bridge Gate Driver"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LM5109BMA_0_1"
-				(rectangle
-					(start -5.08 -10.16)
-					(end 5.08 10.16)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "LM5109BMA_1_1"
-				(pin power_in line
-					(at -7.62 7.62 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "HI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -5.08 0)
-					(length 2.54)
-					(name "LI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 -7.62 0)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 -7.62 180)
-					(length 2.54)
-					(name "LO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 2.54)
-					(name "HS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "HO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 7.62 180)
-					(length 2.54)
-					(name "HB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
@@ -2042,320 +528,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Transistor_FET:IRF3205"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "IRF3205"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "110A Id, 55V Vds, Single N-Channel HEXFET Power MOSFET, 8mOhm Ron, TO-220AB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single N-Channel HEXFET Power MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO?220*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "IRF3205_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "IRF3205_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -2786,678 +958,70 @@
 		)
 	)
 	(junction
-		(at 62.23 64.77)
+		(at 231.14 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0ab06a69-b56e-4eb4-8ef8-5932116fed81")
+		(uuid "1cdf3783-a58d-4160-aa7e-eff8e5531a89")
 	)
 	(junction
-		(at 54.61 81.28)
+		(at 228.6 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0b42b560-3309-42e3-a58e-de506fbef833")
+		(uuid "4443ce11-2e9c-4d64-8af3-48cb6c141414")
 	)
 	(junction
-		(at 62.23 81.28)
+		(at 194.31 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1053b210-b7aa-4416-9225-6263f38decba")
+		(uuid "46825fdf-fe05-440e-ae13-f1d5a42d8b95")
 	)
 	(junction
-		(at 105.41 81.28)
+		(at 233.68 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "14d8b97f-18b9-4577-812f-769e02efaab8")
+		(uuid "a04e4816-2c04-415a-ac5e-021b724473f2")
 	)
 	(junction
-		(at 40.64 165.1)
+		(at 195.58 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "15bc18cb-add6-44d4-8410-1ffee4c61738")
+		(uuid "cd34628a-2306-4884-8dfa-0a99bb4ad61d")
 	)
 	(junction
-		(at 43.18 72.39)
+		(at 193.04 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "15cf35ca-6073-4db1-8625-ed273b547741")
-	)
-	(junction
-		(at 58.42 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "165bfa8b-044a-48d8-812e-7e4f6a4cc575")
-	)
-	(junction
-		(at 115.57 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a87fa5b-7c95-4184-9f01-10aada87398d")
-	)
-	(junction
-		(at 115.57 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e2fe81c-9981-4058-9217-e08a7e4c00de")
-	)
-	(junction
-		(at 115.57 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f552486-6160-4063-877a-b280f49148bf")
-	)
-	(junction
-		(at 190.5 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22746137-6911-4264-b915-a4f575b5cb70")
-	)
-	(junction
-		(at 33.02 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "237a32c8-6695-4fbc-a7b8-03b37a8a7739")
-	)
-	(junction
-		(at 127 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "24b3a0ac-0f08-4acb-8e31-1bd6af912f55")
-	)
-	(junction
-		(at 105.41 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "264b2e8d-45f8-4f30-bb58-2240fc65cf32")
-	)
-	(junction
-		(at 67.31 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "278742bd-6d57-4c78-93b6-5f3131e388df")
-	)
-	(junction
-		(at 54.61 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3baa71a3-aa56-47ff-9e4f-04679ddf13ce")
-	)
-	(junction
-		(at 105.41 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3db0c86f-a8b2-4f2a-89e0-05bc5b140e3a")
-	)
-	(junction
-		(at 115.57 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "422f917b-7fbc-4103-9bd7-016185bf79e2")
-	)
-	(junction
-		(at 67.31 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4852e4ae-e727-4ecd-83dd-1d15c886bfb3")
-	)
-	(junction
-		(at 86.36 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5077af36-fb20-4126-9cf5-19d59fdb3fc9")
-	)
-	(junction
-		(at 33.02 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57e61e1b-f53c-4c0c-b2a2-9388e6ff907a")
-	)
-	(junction
-		(at 167.64 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "583f6baf-5de1-4787-8dc1-da48fffa8994")
-	)
-	(junction
-		(at 54.61 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "622ba31f-8d14-4ac3-8b7f-83bd4fdf7dd0")
-	)
-	(junction
-		(at 182.88 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "653f7636-2f00-421f-8e37-b30328e93179")
-	)
-	(junction
-		(at 186.69 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "69271166-0c48-4f71-a4a3-efa9645e97bc")
-	)
-	(junction
-		(at 49.53 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d4b8467-9cf6-4997-ab3f-a7faff76bf3e")
-	)
-	(junction
-		(at 251.46 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6db4f385-14ed-4de1-b9e7-7c4e75371413")
-	)
-	(junction
-		(at 33.02 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "714308b6-37f7-4cc7-a9a3-225a9b04b78c")
-	)
-	(junction
-		(at 240.03 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76d3750e-31ec-4a51-a82b-b094c469cc12")
-	)
-	(junction
-		(at 229.87 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d0bcbea-3692-4bdc-865a-9f1a0bfa7ccc")
-	)
-	(junction
-		(at 40.64 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "85f96f1c-abfe-492d-8af8-18013f9d119a")
-	)
-	(junction
-		(at 127 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87ac820b-204b-4242-a9dc-45130a03e68b")
-	)
-	(junction
-		(at 210.82 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "885b7302-cc81-44bb-9c43-fa319669a8b7")
-	)
-	(junction
-		(at 54.61 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ddea620-a719-497c-8755-ce1c350edc0a")
-	)
-	(junction
-		(at 66.04 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e47c991-21c3-4437-8534-f0c3a4c6512c")
-	)
-	(junction
-		(at 229.87 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "931e710e-a2fb-4c5e-97a7-71fd69b3c511")
-	)
-	(junction
-		(at 186.69 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c282144-263c-405f-b8c2-da73b8bdf69f")
-	)
-	(junction
-		(at 240.03 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a001ac0f-a7cd-47b8-b575-bc067cb8436b")
-	)
-	(junction
-		(at 173.99 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2682099-871e-4ed4-ae59-ae32fdaca7c9")
-	)
-	(junction
-		(at 240.03 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a341da02-9d4f-4e63-acd8-e54d7f833150")
-	)
-	(junction
-		(at 179.07 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a791e947-888b-484f-a0be-183cc33b653a")
-	)
-	(junction
-		(at 210.82 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8257aad-868b-4237-ad94-2f884215e5d9")
-	)
-	(junction
-		(at 49.53 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8285c4f-f221-42b8-879c-2e8807cba604")
-	)
-	(junction
-		(at 179.07 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab1fc2e1-6e27-4db6-a88f-85805aee3aeb")
-	)
-	(junction
-		(at 182.88 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b55794d3-9324-4d21-974a-a8acb0e93daf")
-	)
-	(junction
-		(at 167.64 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb10cc19-71d9-4f0c-999f-4f84d19cbb0e")
-	)
-	(junction
-		(at 251.46 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bcd31488-7ded-4f0f-b473-abac96040e80")
-	)
-	(junction
-		(at 67.31 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c79fe44b-0f4f-4c80-83b8-5ffa0554206f")
-	)
-	(junction
-		(at 40.64 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ccbf4c76-4122-4a0f-b178-3390b08985ef")
-	)
-	(junction
-		(at 173.99 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d04f0f1f-d398-4c20-8816-c7c9e371071c")
-	)
-	(junction
-		(at 43.18 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d219625d-b3cd-4c5c-9e51-ff279c1b3266")
-	)
-	(junction
-		(at 40.64 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d7f7cefc-b680-46b4-b776-e06c4a467e2d")
-	)
-	(junction
-		(at 240.03 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db7d0b93-daba-4859-bdfc-c26cca9e3351")
-	)
-	(junction
-		(at 67.31 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dcbfb87d-274a-4bc3-acc6-99e4c53b2796")
-	)
-	(junction
-		(at 212.09 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "deccd57b-6274-44ef-b31d-5828676c489e")
-	)
-	(junction
-		(at 190.5 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e13c6204-723c-489e-97cc-b36a8a5dfca7")
-	)
-	(junction
-		(at 54.61 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e33fad6a-f6c1-4487-bb3b-5b3348585654")
-	)
-	(junction
-		(at 66.04 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4fd2e38-5b89-4afc-b315-8e3a8ada0097")
-	)
-	(junction
-		(at 87.63 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e75fa521-e138-4fc0-a15b-8ab3abf15c1c")
-	)
-	(junction
-		(at 33.02 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec829b26-d6e8-4879-b390-5738ac09822c")
-	)
-	(junction
-		(at 54.61 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed38b370-9e16-4f7f-8bf5-374da758f2a1")
-	)
-	(junction
-		(at 86.36 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f05f92b0-f3a3-4455-b9d0-16f91ffeec64")
-	)
-	(junction
-		(at 58.42 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f287f028-7043-44a8-9111-ffd5ed45f0d7")
-	)
-	(junction
-		(at 229.87 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f33e187d-f85e-4ab0-afd2-7c5410d268df")
+		(uuid "e7420372-e8f4-4c38-b141-b822a9c42a2c")
 	)
 	(wire
 		(pts
-			(xy 118.11 59.69) (xy 115.57 59.69)
+			(xy 226.06 137.16) (xy 233.68 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0308e7f9-f7e3-4660-bada-5028aacef127")
+		(uuid "025259f8-b894-48f4-bbb1-683d009df313")
 	)
 	(wire
 		(pts
-			(xy 115.57 60.96) (xy 115.57 66.04)
+			(xy 196.85 132.08) (xy 196.85 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0355d8fd-2599-4836-9e3d-2f318b2e39ec")
+		(uuid "1584bd75-79a1-4924-b8b2-43cd88b1c797")
 	)
 	(wire
 		(pts
-			(xy 190.5 48.26) (xy 190.5 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0739b0ab-a11c-4659-8022-21ba5960040b")
-	)
-	(wire
-		(pts
-			(xy 251.46 36.83) (xy 251.46 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c87b59c-bd2e-492b-8a31-9f8a3ae9344b")
-	)
-	(wire
-		(pts
-			(xy 228.6 69.85) (xy 229.87 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "128a8c45-beb6-4688-a617-e2673ee2be20")
-	)
-	(wire
-		(pts
-			(xy 33.02 179.07) (xy 33.02 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14f64cf1-50b8-4cd7-a02e-fb2f369200c8")
-	)
-	(wire
-		(pts
-			(xy 226.06 114.3) (xy 243.84 114.3)
+			(xy 226.06 114.3) (xy 231.14 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "158d1531-7eaf-41ad-bb73-99167d7417d6")
-	)
-	(wire
-		(pts
-			(xy 190.5 64.77) (xy 190.5 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15c1a8ad-a8ef-408c-aced-1e68fb9acf56")
-	)
-	(wire
-		(pts
-			(xy 229.87 69.85) (xy 232.41 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16c4b16e-ee6d-44c8-87d4-d68aef82e41e")
-	)
-	(wire
-		(pts
-			(xy 242.57 58.42) (xy 240.03 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16e31ff1-cb44-45c1-9df4-f6b9961cc9ee")
-	)
-	(wire
-		(pts
-			(xy 67.31 147.32) (xy 73.66 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18b3d39c-1f59-4c72-9eb7-617948777a17")
-	)
-	(wire
-		(pts
-			(xy 191.77 64.77) (xy 190.5 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a9c11e7-cce5-4105-949e-72a2cac2aabc")
-	)
-	(wire
-		(pts
-			(xy 115.57 58.42) (xy 130.81 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b95f4fc-2ed7-4448-bac5-a77df9ce8588")
-	)
-	(wire
-		(pts
-			(xy 33.02 137.16) (xy 67.31 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c3f2b16-4c31-4c82-b867-3c9ef0bdddef")
-	)
-	(wire
-		(pts
-			(xy 167.64 60.96) (xy 167.64 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ca1d6fe-57c3-42cc-bf15-9564d15c6b94")
-	)
-	(wire
-		(pts
-			(xy 30.48 167.64) (xy 33.02 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d302ee7-3b7c-4165-9192-002062f5be8b")
-	)
-	(wire
-		(pts
-			(xy 195.58 38.1) (xy 190.5 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e4b7025-d0a7-4bcb-962c-9b0b91833923")
-	)
-	(wire
-		(pts
-			(xy 41.91 69.85) (xy 44.45 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "200c7547-9a97-48e9-9149-ce9ef7cee1a5")
-	)
-	(wire
-		(pts
-			(xy 207.01 62.23) (xy 210.82 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2099203f-29bf-4fa0-b083-1820a02bb912")
-	)
-	(wire
-		(pts
-			(xy 91.44 52.07) (xy 91.44 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20a5a979-76dc-4ca8-807f-3ec849d6733e")
-	)
-	(wire
-		(pts
-			(xy 40.64 165.1) (xy 40.64 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22cc7e7a-bea9-4e7e-8f56-5d60cc5ff99d")
-	)
-	(wire
-		(pts
-			(xy 115.57 81.28) (xy 127 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22e8a3b0-0e4c-4dc1-9a6c-187e4bccfc3a")
-	)
-	(wire
-		(pts
-			(xy 49.53 50.8) (xy 49.53 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "236e19ec-a9e4-4924-b2ed-1e58bd907d17")
-	)
-	(wire
-		(pts
-			(xy 58.42 77.47) (xy 58.42 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23cba7b0-9c54-401e-8f77-d120dcdbae11")
-	)
-	(wire
-		(pts
-			(xy 240.03 57.15) (xy 255.27 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24dbfae9-70b1-4ae8-9c35-c3a05c2ff14e")
-	)
-	(wire
-		(pts
-			(xy 215.9 50.8) (xy 215.9 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2532e72a-e24c-4733-a41a-8c09f80696f9")
-	)
-	(wire
-		(pts
-			(xy 104.14 49.53) (xy 105.41 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "266c128a-57dd-47a9-9844-95db56a60f73")
-	)
-	(wire
-		(pts
-			(xy 33.02 139.7) (xy 33.02 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26c0477e-d5e4-493b-86f3-84093eb5021a")
-	)
-	(wire
-		(pts
-			(xy 67.31 146.05) (xy 67.31 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "275f1509-afe6-4299-86e1-3c02357de8fa")
 	)
 	(wire
 		(pts
@@ -3471,26 +1035,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 63.5) (xy 130.81 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "280c1e02-3c9a-411d-9b0f-825516a331ec")
-	)
-	(wire
-		(pts
-			(xy 33.02 165.1) (xy 67.31 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "286b5010-c156-402b-9904-83f8489e157c")
-	)
-	(wire
-		(pts
 			(xy 189.23 116.84) (xy 189.23 119.38)
 		)
 		(stroke
@@ -3498,26 +1042,6 @@
 			(type default)
 		)
 		(uuid "2ac752c8-25ae-4a68-ad9f-6bc7f0cfc4d8")
-	)
-	(wire
-		(pts
-			(xy 62.23 63.5) (xy 67.31 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cbcd0af-7a13-437c-8f92-5827dd68d5bb")
-	)
-	(wire
-		(pts
-			(xy 30.48 139.7) (xy 33.02 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d1689da-0e3d-472a-b371-2e3d0e5ea4a7")
 	)
 	(wire
 		(pts
@@ -3531,113 +1055,53 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 50.8) (xy 91.44 50.8)
+			(xy 196.85 111.76) (xy 201.93 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2deecc48-7901-403a-bd9a-904f370c2c2e")
+		(uuid "2e819885-2b0b-4a80-b3c1-2f43d9626497")
 	)
 	(wire
 		(pts
-			(xy 44.45 69.85) (xy 44.45 49.53)
+			(xy 201.93 114.3) (xy 198.12 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3083a5a9-822b-491c-adab-6e96b5763fc1")
+		(uuid "36c7ede2-18d5-463c-9242-6864697df083")
 	)
 	(wire
 		(pts
-			(xy 173.99 57.15) (xy 173.99 80.01)
+			(xy 236.22 121.92) (xy 236.22 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "32b0e3e9-4236-4766-bb32-e325e8eeb73a")
+		(uuid "372f551b-c5c1-414c-ab4e-daeb19b88cf7")
 	)
 	(wire
 		(pts
-			(xy 190.5 49.53) (xy 191.77 49.53)
+			(xy 226.06 139.7) (xy 234.95 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "33325cff-44c2-4f72-a284-fcba2026df79")
+		(uuid "394670ea-7a32-49a2-b552-641e658ab287")
 	)
 	(wire
 		(pts
-			(xy 67.31 66.04) (xy 66.04 66.04)
+			(xy 199.39 137.16) (xy 199.39 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3408addb-3bde-48ac-965d-1eddf2e09c69")
-	)
-	(wire
-		(pts
-			(xy 179.07 48.26) (xy 179.07 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34d01bbc-6e98-4127-bfd3-32338f5342fb")
-	)
-	(wire
-		(pts
-			(xy 240.03 43.18) (xy 240.03 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "387928da-2661-44bd-bbb2-fa321ff6c9fd")
-	)
-	(wire
-		(pts
-			(xy 54.61 58.42) (xy 54.61 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b5c0dd3-fb13-481d-909a-98da0ef0cef9")
-	)
-	(wire
-		(pts
-			(xy 186.69 62.23) (xy 191.77 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bd9b321-e91a-4764-b731-57030cdaf2b8")
-	)
-	(wire
-		(pts
-			(xy 105.41 49.53) (xy 105.41 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d8497db-9244-4625-b534-840ccc4c40d1")
-	)
-	(wire
-		(pts
-			(xy 254 43.18) (xy 251.46 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3de71388-c85d-4ff0-a146-81386e82791e")
+		(uuid "3e08954a-e172-4a0e-81b7-bc644e201c99")
 	)
 	(wire
 		(pts
@@ -3651,267 +1115,37 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 63.5) (xy 186.69 63.5)
+			(xy 226.06 144.78) (xy 237.49 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "40347e9a-174d-49b5-8b0d-5809b28da41a")
+		(uuid "47449ea3-fb3a-45f5-a958-cf0b6f1d0228")
 	)
 	(wire
 		(pts
-			(xy 179.07 80.01) (xy 240.03 80.01)
+			(xy 237.49 144.78) (xy 237.49 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "428ea7f0-5fc0-4079-a416-b83c9bd26793")
+		(uuid "509987b7-d793-4806-96c9-8b459c502d9c")
 	)
 	(wire
 		(pts
-			(xy 40.64 173.99) (xy 40.64 175.26)
+			(xy 234.95 119.38) (xy 226.06 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43100257-8a21-47d4-817e-501ea66a24f4")
+		(uuid "57eb204e-26c9-4247-9599-798ca4ee52e8")
 	)
 	(wire
 		(pts
-			(xy 127 81.28) (xy 127 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "438da917-a844-43a4-8f88-26c43107a3d6")
-	)
-	(wire
-		(pts
-			(xy 182.88 58.42) (xy 182.88 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4465dc52-efad-433f-b9a0-ff2b77fb0d2e")
-	)
-	(wire
-		(pts
-			(xy 49.53 58.42) (xy 49.53 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4570abc0-41de-4a38-a244-ad74d6f39629")
-	)
-	(wire
-		(pts
-			(xy 105.41 71.12) (xy 105.41 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "494ea77a-5afb-4a02-81b3-a77d52f0a35c")
-	)
-	(wire
-		(pts
-			(xy 173.99 80.01) (xy 179.07 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b27bf79-9a05-4721-be11-e3a1df02ba18")
-	)
-	(wire
-		(pts
-			(xy 229.87 78.74) (xy 229.87 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b35ae51-5d38-4fd8-8c65-368618b63d44")
-	)
-	(wire
-		(pts
-			(xy 115.57 54.61) (xy 115.57 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bfcc899-90c7-489b-a6d3-00a797ab5385")
-	)
-	(wire
-		(pts
-			(xy 73.66 147.32) (xy 73.66 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cbbf0d6-36e6-4b77-98e6-46932183f145")
-	)
-	(wire
-		(pts
-			(xy 166.37 60.96) (xy 167.64 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e4af1a0-5e48-49eb-a874-3ea286a75ed5")
-	)
-	(wire
-		(pts
-			(xy 33.02 162.56) (xy 33.02 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e79c8d2-b383-47ca-abe4-fcd6c32de3db")
-	)
-	(wire
-		(pts
-			(xy 129.54 73.66) (xy 127 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "519aeb69-7731-464e-8233-1f1f3d6ed509")
-	)
-	(wire
-		(pts
-			(xy 210.82 49.53) (xy 207.01 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52e036e1-31f4-41ba-ae2b-87269bb4bbdd")
-	)
-	(wire
-		(pts
-			(xy 166.37 58.42) (xy 182.88 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "539aaee1-e755-4c1d-94a1-2ef0fe64ce19")
-	)
-	(wire
-		(pts
-			(xy 251.46 80.01) (xy 251.46 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54b40437-0cf8-4041-ae5a-4c80eb0eb7d9")
-	)
-	(wire
-		(pts
-			(xy 115.57 76.2) (xy 115.57 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "565814df-1d53-4ba0-b311-53c3874be27a")
-	)
-	(wire
-		(pts
-			(xy 87.63 50.8) (xy 86.36 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56970a39-4dbb-4c17-bca8-be35febf5bdd")
-	)
-	(wire
-		(pts
-			(xy 240.03 59.69) (xy 240.03 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57a3a9e0-2ebe-45ec-a4e1-44f60a2bf89b")
-	)
-	(wire
-		(pts
-			(xy 166.37 66.04) (xy 167.64 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58b4551f-0a26-4807-9764-0831f88c44a0")
-	)
-	(wire
-		(pts
-			(xy 212.09 38.1) (xy 212.09 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59972a29-9b85-4812-b369-8e58ad8fc0a4")
-	)
-	(wire
-		(pts
-			(xy 66.04 50.8) (xy 67.31 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "599c0e87-2f72-46fe-b1c6-50a00c020c84")
-	)
-	(wire
-		(pts
-			(xy 219.71 48.26) (xy 220.98 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bae16d7-3b83-4694-a232-b2a75d31db1e")
-	)
-	(wire
-		(pts
-			(xy 41.91 64.77) (xy 62.23 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c718bad-5d62-42cd-b323-f0f34b69d04a")
-	)
-	(wire
-		(pts
-			(xy 67.31 137.16) (xy 67.31 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dd786da-ee3f-4ae3-b851-dd40e834266c")
-	)
-	(wire
-		(pts
-			(xy 226.06 116.84) (xy 243.84 116.84)
+			(xy 226.06 116.84) (xy 233.68 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3931,73 +1165,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 68.58) (xy 186.69 63.5)
+			(xy 199.39 116.84) (xy 201.93 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6196a27a-ff80-4c2d-ac54-5d544f829049")
-	)
-	(wire
-		(pts
-			(xy 167.64 80.01) (xy 173.99 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "624708d9-e165-493a-9adf-235dc2e31891")
-	)
-	(wire
-		(pts
-			(xy 186.69 76.2) (xy 186.69 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "640052a4-fa20-4bd3-b224-1921ecd76432")
-	)
-	(wire
-		(pts
-			(xy 41.91 62.23) (xy 43.18 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64825d3c-54a9-4f2b-95e1-009832065e97")
-	)
-	(wire
-		(pts
-			(xy 54.61 146.05) (xy 54.61 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6658c226-42ab-475c-ada5-6919a77322ae")
-	)
-	(wire
-		(pts
-			(xy 67.31 165.1) (xy 73.66 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ab43e30-0e93-4e53-843a-c1d294769355")
-	)
-	(wire
-		(pts
-			(xy 66.04 66.04) (xy 66.04 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ae739bc-9fb8-42d4-abe5-59db00dd3228")
+		(uuid "651ea65a-7b1b-4d24-bbe9-a34e816f8ac1")
 	)
 	(wire
 		(pts
@@ -4011,623 +1185,103 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 172.72) (xy 30.48 172.72)
+			(xy 236.22 142.24) (xy 226.06 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d21dfb1-a384-4aae-8a8d-83acda89625c")
+		(uuid "7184492a-3d2b-4fe4-866c-d3a63fe20166")
 	)
 	(wire
 		(pts
-			(xy 33.02 144.78) (xy 30.48 144.78)
+			(xy 226.06 121.92) (xy 236.22 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e224e60-3f15-407a-abc9-d7b0ac416969")
+		(uuid "7348ba34-0f99-4ad7-a0a9-5d1346c42e81")
 	)
 	(wire
 		(pts
-			(xy 54.61 166.37) (xy 54.61 165.1)
+			(xy 201.93 144.78) (xy 193.04 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f3d6544-e668-4e4a-8ba1-90bd25c3483a")
+		(uuid "7c48f65f-9e5f-4672-b6bb-d4ee3a222122")
 	)
 	(wire
 		(pts
-			(xy 62.23 77.47) (xy 62.23 81.28)
+			(xy 201.93 132.08) (xy 196.85 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "731cece4-4ac1-443e-9c0c-5de4721050bd")
+		(uuid "83c18cf8-99d8-467c-a73d-4c1c3162b7ae")
 	)
 	(wire
 		(pts
-			(xy 182.88 59.69) (xy 191.77 59.69)
+			(xy 201.93 139.7) (xy 195.58 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76042b09-01a5-4121-8745-d175c78193f3")
+		(uuid "83d7d8b8-2064-4bcb-ac50-9b2f6a02ca53")
 	)
 	(wire
 		(pts
-			(xy 41.91 59.69) (xy 58.42 59.69)
+			(xy 228.6 111.76) (xy 228.6 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76bba9cc-ed2c-47aa-9dca-13c4bb63d2d8")
+		(uuid "84456a0e-009f-484d-8f98-3403962fa104")
 	)
 	(wire
 		(pts
-			(xy 240.03 57.15) (xy 240.03 58.42)
+			(xy 226.06 132.08) (xy 228.6 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "779a65d7-3320-479b-a9a7-f92e6a590a55")
+		(uuid "8a67b2a6-5992-4828-a496-8ba504edec1c")
 	)
 	(wire
 		(pts
-			(xy 213.36 69.85) (xy 213.36 64.77)
+			(xy 193.04 124.46) (xy 189.23 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77ee30e2-7c52-4d62-85fd-679b1ffc54ee")
+		(uuid "8c6e3240-17fc-4d8f-92e0-44a6c0687c74")
 	)
 	(wire
 		(pts
-			(xy 127 53.34) (xy 130.81 53.34)
+			(xy 195.58 139.7) (xy 195.58 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "789e970f-0a50-41e1-b33e-fb287f9e5689")
+		(uuid "a4a6c1d9-39a2-4dde-afcd-84abf87ff930")
 	)
 	(wire
 		(pts
-			(xy 78.74 39.37) (xy 87.63 39.37)
+			(xy 195.58 119.38) (xy 189.23 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7a19a43b-9c40-4c1f-9f7a-6f27aa05dd60")
-	)
-	(wire
-		(pts
-			(xy 207.01 64.77) (xy 213.36 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a6f90ee-c177-4451-b5df-9d366611cb6f")
-	)
-	(wire
-		(pts
-			(xy 33.02 147.32) (xy 33.02 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b09d550-2c1f-4df3-bf82-226005084667")
-	)
-	(wire
-		(pts
-			(xy 54.61 138.43) (xy 54.61 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bd4d5b0-2872-4f96-aa67-0bf3c0d6fabe")
-	)
-	(wire
-		(pts
-			(xy 54.61 49.53) (xy 66.04 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e740d00-7e35-4320-958a-0a82bc8e2b52")
-	)
-	(wire
-		(pts
-			(xy 88.9 71.12) (xy 96.52 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82583748-01fd-4bf2-bb92-fe4994291bc1")
-	)
-	(wire
-		(pts
-			(xy 215.9 58.42) (xy 215.9 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82deeceb-650f-4918-86b3-d6b30bf03382")
-	)
-	(wire
-		(pts
-			(xy 166.37 68.58) (xy 168.91 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "831378fc-9307-43cd-b243-27fe06667841")
-	)
-	(wire
-		(pts
-			(xy 210.82 49.53) (xy 210.82 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "837b8724-9ff0-4c08-91ea-9301c85009e9")
-	)
-	(wire
-		(pts
-			(xy 127 38.1) (xy 127 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83cc638a-9a83-4d26-9cb9-d5e46cd079fe")
-	)
-	(wire
-		(pts
-			(xy 41.91 72.39) (xy 43.18 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84185431-46c4-496b-aeb0-e1d66bc07a63")
-	)
-	(wire
-		(pts
-			(xy 173.99 48.26) (xy 179.07 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85350e25-4a61-4fbb-a76d-031179955d77")
-	)
-	(wire
-		(pts
-			(xy 54.61 49.53) (xy 54.61 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8547dd8d-9449-4352-b6ce-d2f3fb360562")
-	)
-	(wire
-		(pts
-			(xy 105.41 60.96) (xy 115.57 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "880f4576-c44f-4433-9363-d69f51f0da8c")
-	)
-	(wire
-		(pts
-			(xy 182.88 68.58) (xy 182.88 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88409fcb-a8ad-4dd7-b9e4-05a7fcc41e5a")
-	)
-	(wire
-		(pts
-			(xy 95.25 49.53) (xy 96.52 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8871d2f8-5c9c-4c5a-a654-2822a5091acb")
-	)
-	(wire
-		(pts
-			(xy 251.46 72.39) (xy 251.46 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89a6051e-9ed7-4909-92f8-8a71df50e11e")
-	)
-	(wire
-		(pts
-			(xy 62.23 64.77) (xy 62.23 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b5c2846-86eb-4b5d-b470-35c7e12afc95")
-	)
-	(wire
-		(pts
-			(xy 82.55 63.5) (xy 86.36 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b73c617-5a1d-43f5-b3c5-7a4d626ace23")
-	)
-	(wire
-		(pts
-			(xy 213.36 69.85) (xy 220.98 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d903eec-767d-4de7-ab49-3f475c63f28c")
-	)
-	(wire
-		(pts
-			(xy 66.04 39.37) (xy 66.04 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dec1531-1518-4098-947b-82b5436eae82")
-	)
-	(wire
-		(pts
-			(xy 129.54 44.45) (xy 127 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f116b6d-4274-472d-8c83-1741eb6842b7")
-	)
-	(wire
-		(pts
-			(xy 254 72.39) (xy 251.46 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f9bec17-4efd-4e32-9be6-fd97281af462")
-	)
-	(wire
-		(pts
-			(xy 229.87 48.26) (xy 232.41 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fab0171-02c9-4977-b332-233e0d1cbbd3")
-	)
-	(wire
-		(pts
-			(xy 115.57 38.1) (xy 127 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91927719-9c87-4d40-b1e2-46c1f9d48c52")
-	)
-	(wire
-		(pts
-			(xy 127 73.66) (xy 127 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91c2ec22-f2d5-4ab2-86a3-7df2194091f8")
-	)
-	(wire
-		(pts
-			(xy 54.61 81.28) (xy 115.57 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91df27da-0d67-4caa-96d4-5a217755de2d")
-	)
-	(wire
-		(pts
-			(xy 186.69 63.5) (xy 186.69 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93297923-d64e-40bb-989a-4cf6be1718d0")
-	)
-	(wire
-		(pts
-			(xy 212.09 49.53) (xy 210.82 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9639a7e1-633e-4e91-9819-a29644f30545")
-	)
-	(wire
-		(pts
-			(xy 115.57 44.45) (xy 115.57 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "968f4e0c-0c83-49cd-ad3f-df4b52bf7bbf")
-	)
-	(wire
-		(pts
-			(xy 33.02 175.26) (xy 33.02 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98045c41-50f5-4e0b-93f1-127a843cfcb4")
-	)
-	(wire
-		(pts
-			(xy 43.18 81.28) (xy 49.53 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9914f566-bdaf-4e50-b9ed-8e9157dae0cd")
-	)
-	(wire
-		(pts
-			(xy 251.46 62.23) (xy 255.27 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bc99245-b4d4-470c-95e8-9eb01f3cdc4c")
-	)
-	(wire
-		(pts
-			(xy 44.45 49.53) (xy 49.53 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d23cf19-3e89-4423-94e3-383b9afe37d7")
-	)
-	(wire
-		(pts
-			(xy 182.88 76.2) (xy 182.88 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e608c97-26f4-4707-921c-90e5de8d9f65")
-	)
-	(wire
-		(pts
-			(xy 251.46 43.18) (xy 251.46 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1768605-08b6-408d-a633-8ec973781c6c")
-	)
-	(wire
-		(pts
-			(xy 49.53 49.53) (xy 54.61 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1936882-8b72-4c84-b8df-5cc8e2d19b99")
-	)
-	(wire
-		(pts
-			(xy 86.36 50.8) (xy 82.55 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1ed06a1-0d3e-456d-a8b6-c68211d105d6")
-	)
-	(wire
-		(pts
-			(xy 229.87 48.26) (xy 229.87 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a20bba04-319e-46fe-bff0-8ac47ef3ae61")
-	)
-	(wire
-		(pts
-			(xy 49.53 81.28) (xy 54.61 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2f0ddd8-51bd-4aca-80bb-6273a7173c92")
-	)
-	(wire
-		(pts
-			(xy 73.66 137.16) (xy 73.66 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a34fb8c2-be12-429c-8efa-130d29293414")
-	)
-	(wire
-		(pts
-			(xy 240.03 58.42) (xy 240.03 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3f701fc-aa3c-407b-ad0b-15de4a9e9e9c")
-	)
-	(wire
-		(pts
-			(xy 115.57 58.42) (xy 115.57 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a418d60a-c68e-423e-9162-a63261af6115")
-	)
-	(wire
-		(pts
-			(xy 105.41 80.01) (xy 105.41 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4430e66-b4e5-4653-afad-04fcb36d5010")
-	)
-	(wire
-		(pts
-			(xy 105.41 71.12) (xy 107.95 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4e22b26-0aa7-431a-8b17-e0600b7f199a")
-	)
-	(wire
-		(pts
-			(xy 58.42 69.85) (xy 58.42 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5086b5e-174b-479a-9748-954d0520dafc")
-	)
-	(wire
-		(pts
-			(xy 33.02 134.62) (xy 33.02 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5292096-fdd7-435d-830d-310350ae6b05")
-	)
-	(wire
-		(pts
-			(xy 73.66 175.26) (xy 73.66 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5fa8064-ee1b-4fad-bfce-1123999a9ac1")
-	)
-	(wire
-		(pts
-			(xy 115.57 59.69) (xy 115.57 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a66125d6-8443-4cdf-817b-6a772d0f999b")
-	)
-	(wire
-		(pts
-			(xy 91.44 59.69) (xy 91.44 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7ae97be-8919-4fe5-b5fb-ae3183357ed2")
-	)
-	(wire
-		(pts
-			(xy 212.09 49.53) (xy 215.9 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8011cc7-3d19-4b22-bc62-f9c56aad6f3f")
-	)
-	(wire
-		(pts
-			(xy 66.04 49.53) (xy 66.04 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a95619fd-ad3c-4cdb-babb-364eb287a390")
-	)
-	(wire
-		(pts
-			(xy 229.87 58.42) (xy 229.87 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa09378d-6c9a-48ab-a322-d13e76170452")
+		(uuid "a7af80f4-946d-4404-8fe2-9b1cd160c206")
 	)
 	(wire
 		(pts
@@ -4641,26 +1295,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 147.32) (xy 67.31 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac8fd8e2-83d6-47d7-bd37-5af69aa8502e")
-	)
-	(wire
-		(pts
-			(xy 210.82 58.42) (xy 210.82 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac91dd61-4ac7-4752-a61c-246f1e3a81f1")
-	)
-	(wire
-		(pts
 			(xy 38.1 102.87) (xy 38.1 110.49)
 		)
 		(stroke
@@ -4671,143 +1305,53 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 165.1) (xy 67.31 166.37)
+			(xy 198.12 114.3) (xy 198.12 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b05a8487-db41-4069-8680-07650f6f2465")
+		(uuid "b0d16f9a-fd61-4a93-811f-57eebd55d6e4")
 	)
 	(wire
 		(pts
-			(xy 86.36 63.5) (xy 91.44 63.5)
+			(xy 226.06 134.62) (xy 231.14 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b09c60e2-46f5-4017-a979-b5ffc788c81c")
+		(uuid "b43f72c3-db73-4659-8447-dbe4c7b61677")
 	)
 	(wire
 		(pts
-			(xy 31.75 151.13) (xy 33.02 151.13)
+			(xy 228.6 111.76) (xy 243.84 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b3772329-eaea-4e37-add7-f77515218294")
+		(uuid "b6518156-5c2a-4e3c-a45c-814fc5abfdc4")
 	)
 	(wire
 		(pts
-			(xy 229.87 59.69) (xy 240.03 59.69)
+			(xy 198.12 134.62) (xy 201.93 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b3fec490-8a96-4c43-b946-fa104ca33696")
+		(uuid "b976ea39-74b9-470d-abe1-855afe35a860")
 	)
 	(wire
 		(pts
-			(xy 62.23 69.85) (xy 62.23 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4b8a613-2971-417b-a481-ef921d37d772")
-	)
-	(wire
-		(pts
-			(xy 33.02 175.26) (xy 67.31 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b570e2fc-5f6e-4742-b208-069453e2fb09")
-	)
-	(wire
-		(pts
-			(xy 190.5 38.1) (xy 190.5 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7c9f1b2-0c03-4916-92da-f1f9a15afefa")
-	)
-	(wire
-		(pts
-			(xy 54.61 173.99) (xy 54.61 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b833643c-1566-42e4-951d-4e56d8a2205b")
-	)
-	(wire
-		(pts
-			(xy 127 44.45) (xy 127 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b99cbf0b-748b-49cb-b108-09d3ffaf0cfc")
-	)
-	(wire
-		(pts
-			(xy 87.63 39.37) (xy 87.63 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba55bc0b-21a5-428e-b6f3-ebe2020b38e4")
-	)
-	(wire
-		(pts
-			(xy 31.75 134.62) (xy 33.02 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc46ce3c-ca32-4edb-9870-2792c80d161a")
-	)
-	(wire
-		(pts
-			(xy 88.9 71.12) (xy 88.9 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdc23986-616a-4d08-912d-5027b422bcaf")
-	)
-	(wire
-		(pts
-			(xy 201.93 119.38) (xy 189.23 119.38)
+			(xy 201.93 119.38) (xy 195.58 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bdf46318-7aa9-4553-b883-1acd375f4cc7")
-	)
-	(wire
-		(pts
-			(xy 166.37 71.12) (xy 167.64 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bee02117-4132-4b90-b906-553e1d66f96f")
 	)
 	(wire
 		(pts
@@ -4821,43 +1365,23 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 66.04) (xy 88.9 66.04)
+			(xy 201.93 142.24) (xy 194.31 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c2b43f3c-65ac-4526-8841-46fd1c4b74ab")
+		(uuid "c2d221a8-3f62-42a3-82bc-9dd61653b4ee")
 	)
 	(wire
 		(pts
-			(xy 167.64 66.04) (xy 167.64 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4ea0579-ab40-4bee-b175-3f7b1cd929cc")
-	)
-	(wire
-		(pts
-			(xy 189.23 121.92) (xy 201.93 121.92)
+			(xy 189.23 121.92) (xy 194.31 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c56598f7-9bca-4ed3-8857-724175d77fec")
-	)
-	(wire
-		(pts
-			(xy 40.64 146.05) (xy 40.64 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8954c22-4f79-445a-a30d-fe332ea1e429")
 	)
 	(wire
 		(pts
@@ -4871,113 +1395,13 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 60.96) (xy 95.25 60.96)
+			(xy 233.68 116.84) (xy 243.84 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cbb274a0-d219-4bc6-91d9-d76c54e3faf9")
-	)
-	(wire
-		(pts
-			(xy 240.03 80.01) (xy 251.46 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc198400-5afa-4ec2-9686-de9452241214")
-	)
-	(wire
-		(pts
-			(xy 43.18 67.31) (xy 43.18 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfecc19a-d01b-428e-84d3-e86852d2ccca")
-	)
-	(wire
-		(pts
-			(xy 33.02 151.13) (xy 33.02 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cffbd7b8-0312-4513-9f81-55d8309f8d11")
-	)
-	(wire
-		(pts
-			(xy 86.36 59.69) (xy 86.36 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d36607ee-79fa-48c4-8a89-9a5c522bddc7")
-	)
-	(wire
-		(pts
-			(xy 251.46 52.07) (xy 255.27 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3d71e52-d7ff-4d6b-ac6c-fa2ff8675473")
-	)
-	(wire
-		(pts
-			(xy 58.42 59.69) (xy 58.42 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4d4dfb6-7766-477b-8c6c-e46346fc15ca")
-	)
-	(wire
-		(pts
-			(xy 173.99 49.53) (xy 173.99 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d500f749-bf98-4093-b758-328ffcb49565")
-	)
-	(wire
-		(pts
-			(xy 168.91 48.26) (xy 173.99 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d51b2925-6809-439d-9a15-559f1f37cbd8")
-	)
-	(wire
-		(pts
-			(xy 58.42 60.96) (xy 67.31 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d52e5b63-823c-4d73-b69f-629041a911e1")
-	)
-	(wire
-		(pts
-			(xy 31.75 179.07) (xy 33.02 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5b40bf5-112d-4579-9f2a-a2e45caa1f74")
+		(uuid "cbea09ec-3b18-4bba-9e86-c5b703238f5e")
 	)
 	(wire
 		(pts
@@ -5021,17 +1445,17 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 165.1) (xy 73.66 167.64)
+			(xy 193.04 144.78) (xy 193.04 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "da46373e-8990-413c-8cc3-0883dceb499f")
+		(uuid "dc700928-ceec-40e4-8e57-2daaf27fe1a7")
 	)
 	(wire
 		(pts
-			(xy 226.06 111.76) (xy 243.84 111.76)
+			(xy 226.06 111.76) (xy 228.6 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5041,33 +1465,33 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 162.56) (xy 33.02 162.56)
+			(xy 234.95 139.7) (xy 234.95 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de41992d-8c0e-44bc-b58e-caf63723af9a")
+		(uuid "deddd596-65d1-4585-b697-9bbf2e301d0a")
 	)
 	(wire
 		(pts
-			(xy 168.91 68.58) (xy 168.91 48.26)
+			(xy 201.93 137.16) (xy 199.39 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de8920c1-e561-4119-b441-ee2e23ebfe03")
+		(uuid "dfe85f63-1a95-4033-8552-248f5330f873")
 	)
 	(wire
 		(pts
-			(xy 179.07 57.15) (xy 179.07 80.01)
+			(xy 231.14 114.3) (xy 243.84 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e184a8ea-3bc4-4a55-8996-73d9c3494791")
+		(uuid "e223c167-4d34-421e-9054-e06628348c2d")
 	)
 	(wire
 		(pts
@@ -5081,87 +1505,17 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 60.96) (xy 95.25 49.53)
+			(xy 194.31 142.24) (xy 194.31 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e33f11fb-80bb-47bd-bce4-b34d253e07ef")
+		(uuid "e8c890ef-f40f-45ae-bd8c-cf5b61be7c83")
 	)
 	(wire
 		(pts
-			(xy 228.6 48.26) (xy 229.87 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e428296f-485e-4bf8-af82-41afba2779d6")
-	)
-	(wire
-		(pts
-			(xy 71.12 39.37) (xy 66.04 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e529b8b9-bce4-46b9-812e-ec86252b2924")
-	)
-	(wire
-		(pts
-			(xy 43.18 62.23) (xy 43.18 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e56d0403-1e87-4f8f-91ef-647ea3a8c0ae")
-	)
-	(wire
-		(pts
-			(xy 229.87 69.85) (xy 229.87 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e76b6c12-a54c-4f0e-a66f-b9923737db13")
-	)
-	(wire
-		(pts
-			(xy 41.91 67.31) (xy 43.18 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7e64413-2cfe-4e94-b149-9c0e98336452")
-	)
-	(wire
-		(pts
-			(xy 240.03 53.34) (xy 240.03 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e84b7131-2935-4e32-84fd-b10f09760796")
-	)
-	(wire
-		(pts
-			(xy 207.01 59.69) (xy 219.71 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9066fb5-9c1e-4559-8605-3d208fa9484b")
-	)
-	(wire
-		(pts
-			(xy 201.93 124.46) (xy 189.23 124.46)
+			(xy 201.93 124.46) (xy 193.04 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5171,393 +1525,43 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 36.83) (xy 251.46 36.83)
+			(xy 194.31 121.92) (xy 201.93 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e9d73cbc-5645-4ac3-9092-6e5f24b87299")
+		(uuid "e97474a1-5fbe-444b-8b5e-d21387fc7efe")
 	)
 	(wire
 		(pts
-			(xy 86.36 50.8) (xy 86.36 52.07)
+			(xy 237.49 124.46) (xy 226.06 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eb8992ab-8165-440b-9a3a-f9510640b5cb")
+		(uuid "f8aa533c-0d65-4e35-b4d4-21897824bdd8")
 	)
 	(wire
 		(pts
-			(xy 43.18 72.39) (xy 43.18 81.28)
+			(xy 233.68 137.16) (xy 233.68 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed16760b-7893-4309-baee-a259c6c266e3")
+		(uuid "f98a30c3-f3d1-4d56-938a-9454e2e3e105")
 	)
 	(wire
 		(pts
-			(xy 105.41 49.53) (xy 107.95 49.53)
+			(xy 231.14 134.62) (xy 231.14 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "edcfd098-b1e8-4f89-84d4-5f5abdd4bccb")
-	)
-	(wire
-		(pts
-			(xy 179.07 48.26) (xy 190.5 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efb58e13-977d-4b78-92e4-de174c38c0b4")
-	)
-	(wire
-		(pts
-			(xy 33.02 167.64) (xy 33.02 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f14853b9-8058-43f0-8dcb-76a9d0bfabe0")
-	)
-	(wire
-		(pts
-			(xy 210.82 62.23) (xy 215.9 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f22b5664-e317-4494-8ec5-076f904aeb17")
-	)
-	(wire
-		(pts
-			(xy 203.2 38.1) (xy 212.09 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2cccff2-aa73-41f2-a0ff-3c7f2dba1312")
-	)
-	(wire
-		(pts
-			(xy 67.31 137.16) (xy 73.66 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f40f3384-d283-4eaa-af68-cca3eaca1141")
-	)
-	(wire
-		(pts
-			(xy 240.03 74.93) (xy 240.03 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f432a783-431e-4ed6-ba53-0bd3ad9ea4e8")
-	)
-	(wire
-		(pts
-			(xy 67.31 175.26) (xy 73.66 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f48aff87-90ba-40da-b46f-71ac34426d5b")
-	)
-	(wire
-		(pts
-			(xy 219.71 59.69) (xy 219.71 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9617277-0d2d-411e-9851-3e9b8cc88cc3")
-	)
-	(wire
-		(pts
-			(xy 167.64 71.12) (xy 167.64 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa13410a-f993-42a4-bb89-2d1138677889")
-	)
-	(wire
-		(pts
-			(xy 67.31 173.99) (xy 67.31 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa73dc30-b4e7-4825-a2af-c17cefd6045f")
-	)
-	(wire
-		(pts
-			(xy 105.41 59.69) (xy 105.41 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd95054e-996a-43fc-ba4e-9ae60938e975")
-	)
-	(wire
-		(pts
-			(xy 40.64 137.16) (xy 40.64 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe1f160b-d720-4131-a7d6-de0c12c169d1")
-	)
-	(wire
-		(pts
-			(xy 104.14 71.12) (xy 105.41 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe7d0280-9774-4812-8c41-dc0f27120c07")
-	)
-	(global_label "Q2S"
-		(shape input)
-		(at 254 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "08d50910-314e-447f-b0cf-f4befd4ca7d5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Q1D"
-		(shape input)
-		(at 129.54 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "09c1088b-a534-4dd1-8619-27bfccd37eba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Cin+"
-		(shape input)
-		(at 31.75 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "276d7d98-9f8a-4e11-8c70-c520d9a9f50b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Q12mid"
-		(shape input)
-		(at 118.11 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8c161708-906e-451e-92f2-acc006365bc5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.11 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Q1D"
-		(shape input)
-		(at 254 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8da6ac67-f816-4619-8925-2b9e8147f6db")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Q12mid"
-		(shape input)
-		(at 242.57 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a5d6a1e8-2559-494d-b6c7-f810c1408417")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Cout-"
-		(shape input)
-		(at 31.75 179.07 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a722eed3-548c-4b2c-a854-d9045533a150")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Cout+"
-		(shape input)
-		(at 31.75 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c5342ade-99ed-4916-a5cd-41533bc09d5f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Q2S"
-		(shape input)
-		(at 129.54 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f4ec49cb-b660-4bfa-a616-15950269b5ea")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "Cin-"
-		(shape input)
-		(at 31.75 151.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f839a88e-d47d-4df4-bc9f-32e9c0b749f8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "fb6fc306-3871-4ad9-a8e1-51140f188428")
 	)
 	(symbol
 		(lib_id "power-electronics-trainer-rescue:MBR20100CT-MBR20100CT")
@@ -5757,7 +1761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_4.5mm"
 			(at 152.4 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5831,7 +1835,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_4.5mm"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5905,7 +1909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_4.5mm"
 			(at 152.4 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5979,7 +1983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_4.5mm"
 			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -6031,7 +2035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006224f982")
-		(property "Reference" "J23"
+		(property "Reference" "J9"
 			(at 223.7232 107.1626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6051,7 +2055,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-6_P5.08mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6_1x06_P5.00mm_Horizontal"
 			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6104,7 +2108,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J23")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -6121,8 +2125,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000062269605")
-		(property "Reference" "J22"
-			(at 207.7212 116.3828 0)
+		(property "Reference" "J7"
+			(at 203.2 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6133,7 +2137,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Male"
-			(at 207.7212 118.6942 0)
+			(at 195.58 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6143,7 +2147,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-6_P5.08mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6_1x06_P5.00mm_Horizontal"
 			(at 207.01 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6196,516 +2200,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 224.79 48.26 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00144a3b-6e2b-4b71-a6ec-d83ff59f417d")
-		(property "Reference" "R11"
-			(at 224.79 43.0022 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2"
-			(at 224.79 45.3136 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 224.79 46.482 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 224.79 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 224.79 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 224.79 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ee9f576-ba44-4c57-8218-6f29dc7ea126")
-		)
-		(pin "2"
-			(uuid "3dbbfa58-c7d8-4cc8-ad6d-70cabd53c4ae")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 105.41 76.2 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "038d77b4-1914-49af-ad3a-6f251938e18b")
-		(property "Reference" "R8"
-			(at 107.188 75.0316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 107.188 77.343 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
-			(at 107.188 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C120262.html"
-			(at 105.41 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C120262"
-			(at 105.41 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8ba8f16-201b-457e-9528-83f8d2a0dfbf")
-		)
-		(pin "2"
-			(uuid "f31d0c0d-1404-4562-b8ba-e04c8605654c")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 54.61 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "05100a08-6cc5-40af-ad65-02b7c9717fce")
-		(property "Reference" "C4"
-			(at 58.42 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 58.42 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 55.5752 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 54.61 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C49678.html"
-			(at 54.61 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C49678"
-			(at 54.61 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cf0d8329-a926-4bc7-b79b-663ab51d859b")
-		)
-		(pin "1"
-			(uuid "2d1e068d-e2d4-4daf-b48a-f269140d2678")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 186.69 72.39 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "09ff0053-15c8-429d-8e50-3e427d872c2f")
-		(property "Reference" "R10"
-			(at 191.9478 72.39 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 189.6364 72.39 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 188.468 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 186.69 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 186.69 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894660.html"
-			(at 186.69 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2894660"
-			(at 186.69 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c5ae20a-800a-44b6-aedf-c7e03e4aba71")
-		)
-		(pin "2"
-			(uuid "f5bd28f5-68a6-4326-a710-d7a5793020c8")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 67.31 142.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0fdd8c9f-4888-4ecc-aa79-7a1eb695e8a5")
-		(property "Reference" "R3"
-			(at 69.088 141.0716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 69.088 143.383 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
-			(at 69.088 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 67.31 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C120262.html"
-			(at 67.31 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C120262"
-			(at 67.31 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5182e961-ca72-4c24-8b03-0b475d1f0780")
-		)
-		(pin "2"
-			(uuid "f62cd959-ca5a-4971-b5fc-0698ca1d30a9")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R3")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -6723,7 +2218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12bd2a9f-ef93-4e4e-98b5-240523577ea1")
-		(property "Reference" "J8"
+		(property "Reference" "J2"
 			(at 78.74 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6805,107 +2300,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 182.88 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a9d2638-7f75-479e-a814-d1a6423396f6")
-		(property "Reference" "R9"
-			(at 177.6222 72.39 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 179.9336 72.39 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 181.102 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 182.88 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894660.html"
-			(at 182.88 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2894660"
-			(at 182.88 72.39 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "65625827-d4b6-447c-b340-68bc508c7696")
-		)
-		(pin "2"
-			(uuid "e63efc5a-7220-41e9-aa77-ef5edee4fb7b")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R9")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -6923,7 +2318,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c3a5f30-c272-4cc1-a386-1d426183cb8c")
-		(property "Reference" "J9"
+		(property "Reference" "J3"
 			(at 78.74 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7005,215 +2400,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 215.9 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2805f9ef-6c64-4163-9916-dadea72b9a0f")
-		(property "Reference" "C12"
-			(at 219.71 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 219.71 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 216.8652 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 215.9 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C49678.html"
-			(at 215.9 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C49678"
-			(at 215.9 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7fc32199-5c3a-440f-8215-a8fe11bea661")
-		)
-		(pin "1"
-			(uuid "cf21aa71-17f9-4f37-85ae-0064ed704b4e")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 54.61 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3168ac45-f881-4ba4-b1aa-bd1547a5742e")
-		(property "Reference" "C6"
-			(at 58.42 168.0209 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 uF"
-			(at 58.42 170.5609 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 55.5752 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 54.61 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C440827.html"
-			(at 54.61 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C440827"
-			(at 54.61 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2d99b727-e072-4a11-bf27-dc0822c40093")
-		)
-		(pin "1"
-			(uuid "d6b4661f-cfe1-4367-a05b-dfb078c1e64e")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C6")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -7232,7 +2419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33b3f9aa-630f-4044-8d85-3cef18e1d943")
-		(property "Reference" "J21"
+		(property "Reference" "J6"
 			(at 182.88 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7314,15 +2501,15 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J21")
+					(reference "J6")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 173.99 53.34 0)
+		(lib_id "Connector:Conn_01x06_Male")
+		(at 220.98 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7330,31 +2517,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3cb7f8b3-ed3d-41b2-9b51-70dc2a088674")
-		(property "Reference" "C9"
-			(at 170.434 51.308 0)
+		(uuid "359331be-7832-454a-8de4-eb4f3c4f8385")
+		(property "Reference" "J10"
+			(at 223.7232 127.4826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10 uF"
-			(at 167.894 55.372 0)
+		(property "Value" "Conn_01x06_Male"
+			(at 223.7232 129.794 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 174.9552 57.15 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6_1x06_P5.00mm_Horizontal"
+			(at 220.98 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7364,8 +2549,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 173.99 53.34 0)
+		(property "Datasheet" "~"
+			(at 220.98 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7375,9 +2560,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 173.99 53.34 0)
-			(hide yes)
+		(property "Description" ""
+			(at 220.98 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7385,39 +2569,29 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C89632.html"
-			(at 173.99 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C89632"
-			(at 173.99 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "59a59625-5829-42b4-b2b4-da5365bea7f9")
 		)
 		(pin "1"
-			(uuid "2485c7d2-c886-446e-a949-a63fd76adf0f")
+			(uuid "ee70648d-c12f-45c2-9169-45d956567310")
+		)
+		(pin "2"
+			(uuid "1ef67c00-d859-478b-b3ea-4863da24560c")
+		)
+		(pin "3"
+			(uuid "b208affe-608b-41a5-98a6-4748488dfcea")
+		)
+		(pin "4"
+			(uuid "4c51a8d7-e45d-4ecf-a2ab-84045e3a2acd")
+		)
+		(pin "5"
+			(uuid "253788aa-b080-41ff-a980-e313f08ccd5d")
+		)
+		(pin "6"
+			(uuid "0d1f76ea-feef-462d-a5b9-23eb6c9f4dc7")
 		)
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C9")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -7435,7 +2609,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dd7efd5-a194-4c2c-b9af-a7b98c755284")
-		(property "Reference" "J7"
+		(property "Reference" "J1"
 			(at 78.74 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7517,219 +2691,6 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 26.67 144.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f099c0c-d696-43b0-af22-9809d2ebbe05")
-		(property "Reference" "J3"
-			(at 22.606 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 26.67 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 26.67 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 26.67 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 26.67 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 26.67 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4604bf32-9270-4511-a136-40c462f8025b")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 26.67 67.31 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4029c6c2-d816-4124-a02d-cb317bc08236")
-		(property "Reference" "J1"
-			(at 22.098 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "796634-6"
-			(at 18.288 56.642 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 26.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 26.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C71374.html"
-			(at 26.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "https://www.lcsc.com/product-detail/C71374.html"
-			(at 26.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "977dc5f8-2da6-4616-828f-a6a13c054148")
-		)
-		(pin "5"
-			(uuid "d5e077d1-c019-43f5-b92b-900ab6ea133d")
-		)
-		(pin "2"
-			(uuid "5716464e-cd5a-4b15-bc33-604a47a27762")
-		)
-		(pin "4"
-			(uuid "49425e07-9539-402b-beb6-6ae90f9069af")
-		)
-		(pin "6"
-			(uuid "dabf2115-1ce0-4a28-a531-7dded19a7408")
-		)
-		(pin "3"
-			(uuid "9f43a634-c60a-42c3-909b-dff3b75fb923")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
 					(reference "J1")
 					(unit 1)
 				)
@@ -7748,7 +2709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42631c31-6c6c-4593-8a7b-62dc77d5e946")
-		(property "Reference" "J25"
+		(property "Reference" "J12"
 			(at 250.19 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7830,1015 +2791,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 100.33 71.12 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "489a72a6-0813-4c7a-ae13-cfdb89caa7df")
-		(property "Reference" "R6"
-			(at 100.33 65.8622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2"
-			(at 100.33 68.1736 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 100.33 69.342 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 100.33 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 100.33 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 100.33 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 100.33 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e9c06a70-cac1-4637-92f1-debab06d085f")
-		)
-		(pin "2"
-			(uuid "0fcfc5e0-d824-40d7-8a20-be2b798e173e")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 67.31 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4a52cd4a-e469-48f2-8081-5b36e80e1f29")
-		(property "Reference" "R4"
-			(at 69.088 169.0116 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 69.088 171.323 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
-			(at 69.088 170.18 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 67.31 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C120262.html"
-			(at 67.31 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C120262"
-			(at 67.31 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9bb8f4e0-b52e-4c8d-b1d9-5b1cc76cc385")
-		)
-		(pin "2"
-			(uuid "916efa0d-ca99-4483-a428-3f0616e27dab")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 259.08 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c9620f4-22c6-4cfb-abc9-f2b9400b353a")
-		(property "Reference" "J28"
-			(at 261.62 57.1499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 259.08 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 259.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 259.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 259.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 259.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c03a01b2-ac51-42c7-adf8-d7d25b1593c1")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 134.62 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "513759b1-3eb8-450b-86bf-a7132cdb1549")
-		(property "Reference" "J14"
-			(at 137.16 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 134.62 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 134.62 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 134.62 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 134.62 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "277fc2ba-4144-43c4-8837-53391db70d10")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 134.62 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52c07e05-5e8b-4f71-aeea-86739b42ba48")
-		(property "Reference" "J15"
-			(at 137.16 58.4199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 134.62 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 134.62 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 134.62 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 134.62 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a69f202-5788-4a4b-b5c2-6f8adcba3b94")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IRF3205")
-		(at 113.03 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6006872e-d545-4b4b-b8de-75f10ac9d107")
-		(property "Reference" "Q2"
-			(at 118.237 69.9516 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IRF3205"
-			(at 118.237 72.263 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 119.38 73.025 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-			(at 113.03 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 113.03 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2561.html"
-			(at 113.03 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2561"
-			(at 113.03 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5700627a-a9f8-4d81-b696-34e8d45a7308")
-		)
-		(pin "2"
-			(uuid "10145a0b-192f-48cc-896c-1ec17e5e7d87")
-		)
-		(pin "3"
-			(uuid "71ba8f35-18e1-4707-8c34-579c1ce7a1ed")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 26.67 172.72 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6035421f-0049-4e6a-ab31-49010566316f")
-		(property "Reference" "J5"
-			(at 22.606 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 26.67 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 26.67 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 26.67 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 26.67 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 26.67 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8724d25f-114a-4725-8549-90b08bf39c36")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 259.08 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "657531f9-c2cf-4042-b06e-0183f4f7fc64")
-		(property "Reference" "J29"
-			(at 261.62 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 259.08 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 259.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 259.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 259.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 259.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4861ea7e-dc92-4d41-bdd4-c1ec1c119827")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 229.87 54.61 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "679b8cab-00cb-4c92-8c1b-e881774b4fba")
-		(property "Reference" "R13"
-			(at 231.648 53.4416 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 231.648 55.753 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
-			(at 231.648 54.61 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 229.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 229.87 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C120262.html"
-			(at 229.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C120262"
-			(at 229.87 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b7cdd7c-9dfc-43a3-a102-26e0e43153d8")
-		)
-		(pin "2"
-			(uuid "dcbb5ea9-f253-4807-8675-7f0e8579720e")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 26.67 139.7 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69031f19-618f-4b5d-9287-bc9a282ca29b")
-		(property "Reference" "J2"
-			(at 22.606 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 26.67 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 26.67 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 26.67 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 26.67 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 26.67 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4bd1ea15-4cc6-4974-9d52-83ebccd573e6")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J2")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -8857,7 +2810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b70fbd5-3c5b-4551-af39-258f8e656180")
-		(property "Reference" "J19"
+		(property "Reference" "J4"
 			(at 182.88 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,15 +2892,15 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J19")
+					(reference "J4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IRF3205")
-		(at 113.03 49.53 0)
+		(lib_id "Connector:Conn_01x06_Male")
+		(at 207.01 139.7 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8955,44 +2908,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6ca679dd-dc50-4cc9-8f8f-3fc68635b312")
-		(property "Reference" "Q1"
-			(at 118.237 48.3616 0)
+		(uuid "7064c0c5-36e9-47ab-9a09-73094aa1a08c")
+		(property "Reference" "J8"
+			(at 203.2 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "IRF3205"
-			(at 118.237 50.673 0)
+		(property "Value" "Conn_01x06_Male"
+			(at 195.58 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 119.38 51.435 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-			(at 113.03 49.53 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6_1x06_P5.00mm_Horizontal"
+			(at 207.01 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,33 +2940,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 207.01 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" ""
-			(at 113.03 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2561.html"
-			(at 113.03 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2561"
-			(at 113.03 49.53 0)
-			(hide yes)
+			(at 207.01 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9036,122 +2964,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "5419e960-b61b-42bf-9368-00b3f7ed9074")
+			(uuid "dfd31b4e-08b6-47f0-84ae-470d456b39dc")
 		)
 		(pin "2"
-			(uuid "55f88678-6d6a-48b7-8038-23620ac8cf93")
+			(uuid "6a5e7d4b-5537-4ef7-9aac-8834529eb82f")
 		)
 		(pin "3"
-			(uuid "fa179851-9400-494d-a007-224120ebfeb4")
+			(uuid "7ac88f07-70ac-4dc3-882a-a400255178f9")
+		)
+		(pin "4"
+			(uuid "8971c8f2-df58-4962-b448-b6368f358051")
+		)
+		(pin "5"
+			(uuid "71f61773-a981-4cb5-b4dd-6969a16e14eb")
+		)
+		(pin "6"
+			(uuid "36340bae-61fe-444e-a73b-7ec60ac95242")
 		)
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 40.64 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6fd05b8e-58de-4336-bee4-0860570cc7d2")
-		(property "Reference" "C1"
-			(at 44.45 140.0809 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 uF"
-			(at 44.45 142.6209 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 41.6052 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 40.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C440827.html"
-			(at 40.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C440827"
-			(at 40.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9723bd7c-d7c1-4079-b4dd-acf27175fb4c")
-		)
-		(pin "1"
-			(uuid "a6ce6cbe-9388-44df-bd2c-1dc3df1c6ce2")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C1")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -9169,7 +3002,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74c4e804-9568-4966-91a9-b65bbe8820e8")
-		(property "Reference" "J26"
+		(property "Reference" "J13"
 			(at 250.19 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9251,7 +3084,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J26")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -9270,7 +3103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75aefa2e-ac28-4e8b-9a2e-f40d96bcd795")
-		(property "Reference" "J20"
+		(property "Reference" "J5"
 			(at 182.88 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9352,434 +3185,7 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 151.13 66.04 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "75ec8f1d-21bd-494a-9353-c847b33ec702")
-		(property "Reference" "J17"
-			(at 146.558 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "796634-6"
-			(at 142.748 55.372 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 151.13 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 151.13 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C71374.html"
-			(at 151.13 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "https://www.lcsc.com/product-detail/C71374.html"
-			(at 151.13 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9709abb2-a1dd-4532-8cf7-e2283f208ad5")
-		)
-		(pin "5"
-			(uuid "8d089e34-9752-4db8-8947-aa3614130578")
-		)
-		(pin "2"
-			(uuid "e9efa9e1-c56e-453e-96cb-994516b4fba3")
-		)
-		(pin "4"
-			(uuid "7b4c3c4d-197f-4d71-a0dc-d3d25ca96d75")
-		)
-		(pin "6"
-			(uuid "dd6d13f3-81c8-4f3f-981b-33597ec36eec")
-		)
-		(pin "3"
-			(uuid "b08a387a-8ad6-43f8-b225-3d7d4c9016e8")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 40.64 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "770634ed-b164-498f-a6f8-fc1868c55845")
-		(property "Reference" "C2"
-			(at 44.45 168.0209 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 uF"
-			(at 44.45 170.5609 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 41.6052 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 40.64 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C440827.html"
-			(at 40.64 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C440827"
-			(at 40.64 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6dafbbbf-13a1-4f10-acef-79fedc0f9218")
-		)
-		(pin "1"
-			(uuid "dbe2326f-36e6-4ddc-8c7e-fe8dc8c9f921")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IRF3205")
-		(at 237.49 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "79bd8d77-6c42-48e2-840b-e76d4461cf43")
-		(property "Reference" "Q3"
-			(at 242.697 47.0916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IRF3205"
-			(at 242.697 49.403 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 243.84 50.165 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-			(at 237.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 237.49 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2561.html"
-			(at 237.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2561"
-			(at 237.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4763797f-5abd-4299-9259-e4f62b1ce9cc")
-		)
-		(pin "2"
-			(uuid "75276d9b-c7e9-4ec1-a7e4-c5c9b740fd09")
-		)
-		(pin "3"
-			(uuid "ccab3e27-6ba8-4f2d-8f93-9b13b976620c")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 58.42 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d59d16d-b56e-4ac0-abb5-ffb50463f04d")
-		(property "Reference" "R1"
-			(at 53.1622 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 55.4736 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 56.642 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 58.42 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 58.42 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894660.html"
-			(at 58.42 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2894660"
-			(at 58.42 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3583fc1c-95c7-43bc-aaaa-f150babc04d9")
-		)
-		(pin "2"
-			(uuid "c9fa6d4f-841e-420b-b471-14fca79f31d7")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R1")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -9797,7 +3203,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8777a033-3fbc-49e2-9cb7-590a6c586bf7")
-		(property "Reference" "J24"
+		(property "Reference" "J11"
 			(at 250.19 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9879,2804 +3285,192 @@
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 91.44 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "95d86a61-e352-4f08-aa88-2fcca1f7700d")
-		(property "Reference" "C8"
-			(at 95.25 54.6099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 95.25 57.1499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 92.4052 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 91.44 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C49678.html"
-			(at 91.44 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C49678"
-			(at 91.44 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "43d01f1d-9856-49e0-9c05-1c4431e2a794")
-		)
-		(pin "1"
-			(uuid "2ba42ce3-43b1-449a-8a7b-69aea1c3f344")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IRF3205")
-		(at 237.49 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "988fc4d6-26a2-4d09-8daf-cb8e53bc4bb6")
-		(property "Reference" "Q4"
-			(at 242.697 68.6816 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IRF3205"
-			(at 242.697 70.993 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 243.84 71.755 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-			(at 237.49 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 237.49 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2561.html"
-			(at 237.49 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2561"
-			(at 237.49 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8c3f787e-8bde-405d-a3d1-ff80dcb5d382")
-		)
-		(pin "2"
-			(uuid "2912dcb1-ed7d-4bfb-8029-f0a65a0b0d50")
-		)
-		(pin "3"
-			(uuid "a81acd43-176e-45cc-b395-6a53462e8369")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "Q4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SS1150")
-		(at 74.93 39.37 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9b94615c-41b7-4228-b105-41bbc81d5567")
-		(property "Reference" "D2"
-			(at 75.2475 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS1150"
-			(at 75.2475 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 74.93 34.925 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.wontop.com/uploadfiles/56/sort_excel/pdf/ss1150.pdf"
-			(at 74.93 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "150V 1A Schottky Diode, SMA"
-			(at 74.93 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C47021023.html"
-			(at 74.93 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C47021023"
-			(at 74.93 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a2c1c8c9-75ed-4c5c-b3f7-d38a7b10e454")
-		)
-		(pin "1"
-			(uuid "bc08eb63-d98c-4ef4-a612-5ff8240d2e7f")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 54.61 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d5d52a6-bf82-4c9f-a7b3-c16bdd0a0e70")
-		(property "Reference" "C5"
-			(at 58.42 140.0809 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 uF"
-			(at 58.42 142.6209 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 55.5752 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 54.61 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C440827.html"
-			(at 54.61 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C440827"
-			(at 54.61 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d6f1a02a-22e7-4779-bb3b-f57cd431545a")
-		)
-		(pin "1"
-			(uuid "f36d63c0-70ba-496e-a655-e94fb0a9f9dc")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 210.82 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a25b4dc7-28cd-4ae8-9ba3-a339b72db002")
-		(property "Reference" "C11"
-			(at 207.264 52.578 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1 uF"
-			(at 205.74 56.642 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 211.7852 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 210.82 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C28323.html"
-			(at 210.82 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C28323"
-			(at 210.82 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e30aca2e-3836-4d3c-bed4-248b388d2bd2")
-		)
-		(pin "1"
-			(uuid "2f12fcaf-dcc5-418e-8319-bc031d53d971")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 77.47 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a30b2cc8-48d3-4062-8343-357a95aaa87e")
-		(property "Reference" "J11"
-			(at 81.534 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 77.47 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 77.47 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 77.47 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 77.47 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f48cc68-a221-4720-a751-cf216cabf745")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
 					(reference "J11")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 179.07 53.34 0)
-		(unit 1)
-		(body_style 1)
+	(sheet
+		(at 71.12 46.99)
+		(size 33.02 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a3162df7-46b4-4744-818c-cf94e9d8d695")
-		(property "Reference" "C10"
-			(at 182.88 52.0699 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "30d5fa75-0289-44b2-be42-e18e539052d8")
+		(property "Sheetname" "Half Bridge 1"
+			(at 71.12 46.2784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
-		(property "Value" "100 nF"
-			(at 182.88 54.6099 0)
+		(property "Sheetfile" "half bridge.kicad_sch"
+			(at 71.12 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left top)
 			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 180.0352 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 179.07 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C49678.html"
-			(at 179.07 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C49678"
-			(at 179.07 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9a621d89-11ad-40ea-8377-55d7409fa020")
-		)
-		(pin "1"
-			(uuid "b49748dd-2401-4410-832f-7e76ed6c55e7")
 		)
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C10")
-					(unit 1)
+					(page "4")
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 259.08 52.07 0)
-		(unit 1)
-		(body_style 1)
+	(sheet
+		(at 224.79 52.07)
+		(size 27.94 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ab39c0f7-b2ed-43fb-8136-bb3e68e75d17")
-		(property "Reference" "J27"
-			(at 261.62 52.0699 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "712cadc5-59d8-464f-81bf-4c28fd3ae788")
+		(property "Sheetname" "Out Cap"
+			(at 224.79 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
-		(property "Value" ""
-			(at 259.08 52.07 0)
+		(property "Sheetfile" "capacitors.kicad_sch"
+			(at 224.79 72.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 259.08 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 259.08 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 259.08 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 259.08 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "167633df-5436-46b8-8789-ca3b3dae2e95")
 		)
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J27")
-					(unit 1)
+					(page "3")
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 77.47 139.7 0)
-		(unit 1)
-		(body_style 1)
+	(sheet
+		(at 34.29 53.34)
+		(size 27.94 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b72208e1-a123-43f9-8aec-0db0e38df2b1")
-		(property "Reference" "J10"
-			(at 81.534 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 77.47 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 77.47 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 77.47 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 77.47 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90ce6802-637b-4d3c-8f88-b1fd75fbed4c")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 100.33 49.53 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c20de7e3-3cf8-4a78-b614-4a787d474d05")
-		(property "Reference" "R5"
-			(at 100.33 44.2722 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2"
-			(at 100.33 46.5836 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 100.33 47.752 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 100.33 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 100.33 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 100.33 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 100.33 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21079e01-198c-42b8-8cc8-75401b86f1ab")
-		)
-		(pin "2"
-			(uuid "99292eba-3a91-45ff-8d22-5a99fcde6fba")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 134.62 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c3dbafb1-395f-4a57-b903-420ac9ee4d45")
-		(property "Reference" "J16"
-			(at 137.16 63.4999 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9dccc759-80c1-4fe9-8eeb-5e753e4b8fdb")
+		(property "Sheetname" "In Cap (page 2)"
+			(at 34.29 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
-		(property "Value" ""
-			(at 134.62 63.5 0)
+		(property "Sheetfile" "capacitors.kicad_sch"
+			(at 34.29 74.2446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cde2926c-16d2-46a3-99f7-edd5d11c1da3")
 		)
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J16")
-					(unit 1)
+					(page "2")
 				)
 			)
 		)
 	)
-	(symbol
-		(lib_id "796638-6:796638-6")
-		(at 158.75 63.5 180)
-		(unit 1)
-		(body_style 1)
+	(sheet
+		(at 176.53 46.99)
+		(size 33.02 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d2960e12-85be-4ee0-967f-d91661493dff")
-		(property "Reference" "J18"
-			(at 158.75 50.8 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aee5c454-b6f8-4b62-8243-97c429da13b7")
+		(property "Sheetname" "Half Bridge 2"
+			(at 176.53 46.2784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left bottom)
 			)
 		)
-		(property "Value" "796638-6"
-			(at 158.75 53.34 0)
+		(property "Sheetfile" "half bridge.kicad_sch"
+			(at 176.53 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
-		)
-		(property "Footprint" "796638-6:TE_796638-6"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/796638-6_TE_Connectivity.pdf"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "6 Position Terminal Block Header, Male Pins, Shrouded (4 Side) 0.200\" (5.08mm) 90°, Right Angle Through Hole"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Comment" "796638-6"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/796638-6_TE_Connectivity.pdf"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "EU_RoHS_Compliance" "Compliant"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "TE Connectivity"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "796638-6"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "R"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/796638-6/TE+Connectivity+AMP+Connectors/view-part/"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C8435.html"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C8435"
-			(at 158.75 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8d7c7e5f-7904-4273-a057-7a53617a11ee")
-		)
-		(pin "5"
-			(uuid "f9489a1a-8b56-47f2-8013-bdedaecb2366")
-		)
-		(pin "3"
-			(uuid "48d9743f-f5ef-417c-9823-a9d2d88f1276")
-		)
-		(pin "4"
-			(uuid "5ce57425-7fa7-452a-93b2-6993c099eff0")
-		)
-		(pin "1"
-			(uuid "715d9ed7-7fb1-46ce-8b4a-69939b3cdead")
-		)
-		(pin "6"
-			(uuid "ad6d70cf-c93e-463e-b6a1-9c5f3965fee9")
 		)
 		(instances
 			(project "power electronics trainer"
 				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 224.79 69.85 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d2a70b8c-b706-4eb7-b150-929037c3f136")
-		(property "Reference" "R12"
-			(at 224.79 64.5922 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2"
-			(at 224.79 66.9036 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 224.79 68.072 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 224.79 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 224.79 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "https://www.lcsc.com/product-detail/C2894626.html"
-			(at 224.79 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b23b365f-0a6a-42a1-8f80-70820c9cc1f2")
-		)
-		(pin "2"
-			(uuid "d7a4ea77-ca4f-470c-930a-02578f51e5b7")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SS1150")
-		(at 199.39 38.1 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d549aff0-2fc9-4629-9ce9-13b569a43c87")
-		(property "Reference" "D3"
-			(at 199.7075 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS1150"
-			(at 199.7075 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 199.39 33.655 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.wontop.com/uploadfiles/56/sort_excel/pdf/ss1150.pdf"
-			(at 199.39 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "150V 1A Schottky Diode, SMA"
-			(at 199.39 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C47021023.html"
-			(at 199.39 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C47021023"
-			(at 199.39 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b3e070f2-7f46-4816-9e93-f61e4a74cf66")
-		)
-		(pin "1"
-			(uuid "aa2c89fa-8a88-4c88-9b7b-c45808164d5b")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 229.87 74.93 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d837fa34-4b9c-441e-9497-2a2498e2eb8a")
-		(property "Reference" "R14"
-			(at 231.648 73.7616 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 231.648 76.073 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
-			(at 231.648 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 229.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 229.87 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C120262.html"
-			(at 229.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C120262"
-			(at 229.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b52c567d-e6af-45c6-98c1-6c4c47e199e2")
-		)
-		(pin "2"
-			(uuid "86a93364-5b38-4842-93ef-81707b450bad")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 26.67 167.64 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d9357b41-b04c-4df6-bc45-762d5ad19b14")
-		(property "Reference" "J4"
-			(at 22.606 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 26.67 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 26.67 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 26.67 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 26.67 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 26.67 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "111560ee-4146-427f-8124-534a5dfab3a2")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 77.47 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4d43aa0-2ef2-4bfd-8957-ffafb76aceb2")
-		(property "Reference" "J13"
-			(at 81.534 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 77.47 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 77.47 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 77.47 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 77.47 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "579243f1-70a2-4790-8b6f-62bfeda52c1b")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 49.53 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e6695d36-e529-417e-abf3-de9f32a1d294")
-		(property "Reference" "C3"
-			(at 45.974 52.578 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10 uF"
-			(at 43.434 56.642 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 50.4952 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 49.53 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C89632.html"
-			(at 49.53 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C89632"
-			(at 49.53 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "68374f71-0a12-430a-8447-8bb6202cb849")
-		)
-		(pin "1"
-			(uuid "da362fbd-41fa-4467-a6a7-9a1580bc92db")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Driver_FET:LM5109BMA")
-		(at 199.39 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ede06c0e-12c7-497a-86b7-bd9ccf1fad76")
-		(property "Reference" "U2"
-			(at 199.39 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM5109BMA"
-			(at 199.39 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 199.39 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm5109b.pdf"
-			(at 199.39 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Half-Bridge Gate Driver, Output Current 1.0A, 100V, SOIC-8"
-			(at 199.39 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C116862.html"
-			(at 199.39 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C116862"
-			(at 199.39 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "72df1c40-49a2-4d67-b882-780bafcb95d4")
-		)
-		(pin "1"
-			(uuid "ed2e213c-410a-4bad-9926-a4883acc3a7e")
-		)
-		(pin "5"
-			(uuid "99690743-6f8c-45c0-a222-60b2b8064088")
-		)
-		(pin "7"
-			(uuid "c1029abf-6f9c-4e20-ba0f-5412c3b7740a")
-		)
-		(pin "3"
-			(uuid "4f670a55-cb9c-4cb5-b0b2-05a725c6e1e7")
-		)
-		(pin "6"
-			(uuid "5b909f65-dd5c-4729-9549-a7c7a6dc07b1")
-		)
-		(pin "8"
-			(uuid "28b57f69-5a9d-41dd-b449-ff421f1276a1")
-		)
-		(pin "4"
-			(uuid "00639f5a-d701-4d7f-85cc-2350c894eb03")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "796638-6:796638-6")
-		(at 34.29 64.77 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef31ddc6-456f-4116-8c55-4f580c9a3e69")
-		(property "Reference" "J6"
-			(at 34.29 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "796638-6"
-			(at 34.29 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "796638-6:TE_796638-6"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/796638-6_TE_Connectivity.pdf"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "6 Position Terminal Block Header, Male Pins, Shrouded (4 Side) 0.200\" (5.08mm) 90°, Right Angle Through Hole"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Comment" "796638-6"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/796638-6_TE_Connectivity.pdf"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "EU_RoHS_Compliance" "Compliant"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "TE Connectivity"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "796638-6"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "R"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/796638-6/TE+Connectivity+AMP+Connectors/view-part/"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C8435.html"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C8435"
-			(at 34.29 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "821bfa3f-137d-4853-abdc-b5ee0e2f137e")
-		)
-		(pin "5"
-			(uuid "5c807685-fdbd-41f2-a938-018fc2afd113")
-		)
-		(pin "3"
-			(uuid "a156d13f-4dcd-416e-a834-a7a2a3b8d242")
-		)
-		(pin "4"
-			(uuid "56ab5c68-eeab-4210-8688-d6d6ce05661b")
-		)
-		(pin "1"
-			(uuid "54d73f6f-ef09-4997-8bd0-ede5dfc332d9")
-		)
-		(pin "6"
-			(uuid "cd073c45-d276-4f2f-8bcd-7a66ae690380")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 86.36 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f2621fda-3873-4310-949f-d957816f1a73")
-		(property "Reference" "C7"
-			(at 82.804 53.848 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1 uF"
-			(at 81.28 57.912 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 87.3252 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 86.36 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C28323.html"
-			(at 86.36 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C28323"
-			(at 86.36 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "878fb0ed-ad53-43b5-b3c3-daee4a23668b")
-		)
-		(pin "1"
-			(uuid "2b8e20d5-41cf-4d98-bd11-721574075c5e")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 62.23 73.66 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f48e3a7c-b2e5-4e9f-97da-5f861b23193b")
-		(property "Reference" "R2"
-			(at 67.4878 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 65.1764 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 64.008 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 62.23 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 62.23 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C2894660.html"
-			(at 62.23 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C2894660"
-			(at 62.23 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "39f920af-b767-4b12-97ff-8f7edb57a6ec")
-		)
-		(pin "2"
-			(uuid "b207a390-38c3-4d3f-87a2-136fb49b4bc1")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Driver_FET:LM5109BMA")
-		(at 74.93 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f4e38eb0-1794-4701-85a3-00a7e382f893")
-		(property "Reference" "U1"
-			(at 74.93 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM5109BMA"
-			(at 74.93 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 74.93 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm5109b.pdf"
-			(at 74.93 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Half-Bridge Gate Driver, Output Current 1.0A, 100V, SOIC-8"
-			(at 74.93 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C116862.html"
-			(at 74.93 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C116862"
-			(at 74.93 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "98648b8c-fcc8-409a-aad5-b37afb273e6d")
-		)
-		(pin "1"
-			(uuid "607d2f09-a6f1-41aa-85d1-0157e4d64978")
-		)
-		(pin "5"
-			(uuid "9d8170f2-9d1f-49fb-9978-8fff1830129a")
-		)
-		(pin "7"
-			(uuid "d3a29c48-79c9-42ef-9a71-279205264fd1")
-		)
-		(pin "3"
-			(uuid "9ed5d7f8-ee74-4d61-aa01-93791b33b653")
-		)
-		(pin "6"
-			(uuid "802ba2f2-8d0d-4545-ac37-8a3bba85327c")
-		)
-		(pin "8"
-			(uuid "c1cb63e3-88b4-4be9-84e5-7dae4dbc28d3")
-		)
-		(pin "4"
-			(uuid "88f4f77c-0c4c-4458-83f3-4b42063f3437")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 105.41 55.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fbe63a3b-3c87-4211-95fe-bdee79dc6e49")
-		(property "Reference" "R7"
-			(at 107.188 54.7116 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 107.188 57.023 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical"
-			(at 107.188 55.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 105.41 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C120262.html"
-			(at 105.41 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C120262"
-			(at 105.41 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f84e760-eeb3-4c57-9d43-24e699f33761")
-		)
-		(pin "2"
-			(uuid "ce2df732-cb99-4974-8cb3-e45754a80317")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Banana sockets:Banana_Socket_2_mm")
-		(at 77.47 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ff91ae27-c759-4015-8c9f-3ebba8e42704")
-		(property "Reference" "J12"
-			(at 81.534 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 77.47 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "banana sockets:Banana socket 2 mm"
-			(at 77.47 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "link" "https://www.lcsc.com/product-detail/C19268101.html"
-			(at 77.47 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C19268101"
-			(at 77.47 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b2bdd98-7470-4a39-8a54-7c19354062ec")
-		)
-		(instances
-			(project "power electronics trainer"
-				(path "/df7c2ec2-a71a-47ee-8895-b27dbfbc12ae"
-					(reference "J12")
-					(unit 1)
+					(page "5")
 				)
 			)
 		)

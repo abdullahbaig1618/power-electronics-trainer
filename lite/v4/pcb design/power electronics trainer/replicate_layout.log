@@ -1,0 +1,148 @@
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'win32'
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.11.5 (main, Oct 29 2026, 05:20:44) [MSC v.1951 64 bit (AMD64)]'
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.8
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x00000261242ED360>
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 501:Preparing replicator with C4 as a reference
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 118:getting a list of all footprints on board
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 549:source anchor footprint is 'C4'
+Located on: ['/Output Capacitor/']
+With filenames: ['capacitors.kicad_sch']
+With sheet_id:['/Output Capacitor/']
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 556:Corresponding footprints are 
+[('C4', ['/Output Capacitor/']), ('C2', ['/Input Capacitor/'])]
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 568:Showing dialog
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Output Capacitor/', file:'capacitors.kicad_sch'
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['C4', 'C2']
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['C4', 'C2']
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Input Capacitor/']]
+11-11 16:57:24 root 156:possible dst fp: ['C4', 'C2']
+11-11 16:57:24 root 160:src nets: ['Cap+', 'Cap-']
+11-11 16:57:24 root 161:norm nets: ['Cap+', 'Cap-']
+11-11 16:57:24 root 169:dst fp: C4, sheet path: /Input Capacitor/, fp path: /Output Capacitor/
+11-11 16:57:24 root 169:dst fp: C2, sheet path: /Input Capacitor/, fp path: /Input Capacitor/
+11-11 16:57:24 root 193:list of found dst fps: ['C2']
+11-11 16:57:24 root 196:list of sheets for listbox: ['/Input Capacitor/ (C2)']
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['/Output Capacitor/']
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 435:Using frame-relative dialog position
+11-11 16:57:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 580:Dialog position: wx.Point(2080, -1340)
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Output Capacitor/', file:'capacitors.kicad_sch'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['C4', 'C2']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['C4', 'C2']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Input Capacitor/']]
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 280:Replicating layout
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 289:Starting replication of sheets: [['/Input Capacitor/']]
+on level: ['/Output Capacitor/']
+with tracks=True, zone=True, text=True, text=True, intersecting=False, remove=False, locked footprints=False, group_only=False
+11-11 16:57:26 root 372:updating GUI message: 'Preparing for replication'
+11-11 16:57:26 root 377:updating GUI with: 0
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 359:Getting the list of source footprints
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 369:Getting the list of all the remaining footprints
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 376:Getting source tracks
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 380:Getting source zones
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 384:Getting source text items
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 388:Getting source drawing items
+11-11 16:57:26 root 372:updating GUI message: 'Replicating footprints'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 900:Replicating footprints
+11-11 16:57:26 root 377:updating GUI with: 0
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['/Input Capacitor/']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'C4'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'C2'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:22589e11-e769-4aec-babb-a06c7f9fa01d
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:025e77e1-f595-40cc-b46b-65b970b0bf83
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:20820d85-5179-4562-b9f5-86df00da1f3f
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:2175cd69-b922-4ead-8202-6d507bca444f
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:f02d7821-b3fb-46bc-b679-37a3feed9b7f
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:e68698c9-6442-48db-abce-61cfe45b2f5e
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'J17'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '87CAFE7A-C446-4C8E-899C-B15089BD15E1'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '87CAFE7A-C446-4C8E-899C-B15089BD15E1'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'J13'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:751007cf-78cd-4ef2-baac-4e6bb5c62d7f
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:76fd2609-9403-4cfe-957a-6f22282ff5eb
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:32c0fd13-a376-4266-b31a-370c9c6959d7
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:afd05a7e-cd0e-4001-8555-a5b1c673862e
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:7df58c91-97c6-49ef-ab31-a83ddcc0f338
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:9ccbb6ae-ab10-41f4-9542-3074c3737a34
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'C3'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'E821690C-A929-408A-9F2A-640D9DF82497'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'E821690C-A929-408A-9F2A-640D9DF82497'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'C1'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:aa23ed1b-8970-49ab-a2e7-9c5c6436da7d
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:c81de0f3-f75e-4609-acda-736219f20617
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:97116ca1-7963-4805-90c0-81de88af8efd
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:a8a1c580-73ad-445d-8021-3fbc45c71d4a
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:6d3d175c-7575-41d8-ad34-9a549e6b593f
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:54ed55c7-fc81-4237-9791-8e1b22e62548
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R2'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'D313E638-DE23-4E76-B304-0C49E4FE90F4'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'D313E638-DE23-4E76-B304-0C49E4FE90F4'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R1'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:5157bd01-d85a-4cfc-a18d-e16572fe7af8
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:3ef51877-92aa-431d-8237-e8256206438b
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:c0f48161-821b-41e7-8083-2b22239716ae
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:81578202-5fd3-4f9b-83a1-4cf323563e19
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:72bdc483-0d03-4d8d-b992-29cfd51ef76e
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:fd77c8cb-6548-4c7d-a9fa-ee31e099e1bc
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'J16'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '96923A3A-B38C-4DF2-B68D-443338FAD0F8'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '96923A3A-B38C-4DF2-B68D-443338FAD0F8'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'J12'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:29498549-6b22-401f-8fbc-f3523be03dea
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:d2052311-1809-4af5-ad16-602e6c9ab9fc
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:eca208e1-a955-478f-9800-ecbc622f4b5d
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:045f860c-8b1f-407f-b4ee-56afc2ffc5e0
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:97f4aa68-fb26-4374-a814-8b84697367d6
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:f55a71b2-48de-4733-8d7e-b0f1517f39eb
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'J19'
+11-11 16:57:26 root 377:updating GUI with: 85
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'BEA4D193-2F88-4D3B-BC48-23A2DBC8A73A'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'BEA4D193-2F88-4D3B-BC48-23A2DBC8A73A'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'J15'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:da8ab43c-5712-4698-b968-494a6f1fe703
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:9694031b-8dd5-4cce-a777-7822729ef210
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:3827a1b4-b683-4f0e-9239-3d90b21edd30
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:5debe131-cac3-407e-802c-904aba1cb905
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:afcc559e-9c9a-4d5b-b31a-8b8931f6056c
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:a0690b4e-5194-45cc-9b50-b20b6e8b1f3b
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'J18'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '772C8A90-FD9E-4728-A80F-C26FC91B2F4D'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '772C8A90-FD9E-4728-A80F-C26FC91B2F4D'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'J14'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:41260499-650f-426d-8f91-5bf148ee4294
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:0b48f1cc-a290-48e3-b0db-ee18f75414c6
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:618180c3-15ef-458c-af64-2c634cd8a3df
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:694b08ce-d2bf-4967-a34d-a92251339202
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:97b506be-74d5-43d3-9291-566fe7a600c7
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:499d0762-22fc-409e-a835-9959140bdcb5
+11-11 16:57:26 root 372:updating GUI message: 'Replicating tracks'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1051:Replicating tracks
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1057:Replicating tracks on sheet ['/Input Capacitor/']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Input Capacitor/'] :[('Cap+', 'Cap+'), ('Cap-', 'Cap-')]
+11-11 16:57:26 root 372:updating GUI message: 'Replicating zones'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1121:Replicating zones
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1128:Replicating zones on sheet ['/Input Capacitor/']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Input Capacitor/'] :[('Cap+', 'Cap+'), ('Cap-', 'Cap-')]
+11-11 16:57:26 root 372:updating GUI message: 'Replicating text'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1210:Replicating text
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1217:Replicating text on sheet ['/Input Capacitor/']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 root 372:updating GUI message: 'Replicating drawings'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1261:Replicating drawings
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1267:Replicating drawings on sheet ['/Input Capacitor/']
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '6D801680-DA91-43D8-964F-2C1FEB35A4DB'
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Input Capacitor/'] :[('Cap+', 'Cap+'), ('Cap-', 'Cap-')]
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1287:replicating 0 drawins
+11-11 16:57:26 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 296:Replication complete
