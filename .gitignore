@@ -34,3 +34,5 @@ _autosave-*
 # ---------------------------------------------------------------------
 # Stores your local window positions, zoom levels, and personal paths
 *.kicad_prl
+
+Documentation/
